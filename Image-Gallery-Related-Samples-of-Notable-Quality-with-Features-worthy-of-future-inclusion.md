@@ -2,7 +2,10 @@
 
 ## Image 3D Galleries
 
+![3D Carousel Gallery](https://codepen.io/dudleystorey/pen/kiajB/images/small.png)
+
 * [3D Carousel Gallery](https://codepen.io/dudleystorey/pen/kiajB)
+
 * [CSS 3D Image Flip Gallery With Dynamic Shadows](https://codepen.io/dudleystorey/pen/KdAev)
 * [CSS 3D Bending Effect - Page Flip](https://codepen.io/_fbrz/pen/whxbF)
 * [3D Photograph](https://codepen.io/nickpettit/pen/gKqFh)
@@ -181,7 +184,6 @@
 
 ## Image Extra Docs and Links
 
-* [Editing Image Gallery Related Samples of Notable Quality with Features worthy of future inclusion · detain/neverending-eye-candy-gallery Wiki](https://github.com/detain/neverending-eye-candy-gallery/wiki/Image-Gallery-Related-Samples-of-Notable-Quality-with-Features-worthy-of-future-inclusion/_edit)
 * [Faster UI Animations With Velocity JS — Smashing Magazine](https://www.smashingmagazine.com/2014/06/faster-ui-animations-with-velocity-js/)
 * [JavaScript Awesomeness — Or How To Animate Without jQuery — Smashing Magazine](https://www.smashingmagazine.com/2014/09/animating-without-jquery/)
 * [CSS vs. JS Animation: Which is Faster?](https://davidwalsh.name/css-js-animation)
@@ -254,5 +256,4 @@
 * [Slideshow with object-fit and flexbox](https://codepen.io/pouretrebelle/pen/wBPpjp)
 * [AutoPlay Responsive CSS only Slider](https://codepen.io/kylerberry/pen/IBkyv)
 * [Elastic Slider](https://codepen.io/Taron/pen/jyeIi)
-
 
