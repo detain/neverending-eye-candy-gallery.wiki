@@ -9,7 +9,7 @@
 * [Pure CSS Rotating Spiral Image Gallery](https://codepen.io/thebabydino/pen/DhnGF)
 * [CSS3 3D image animation](https://codepen.io/dehash/pen/Bfory)
 * [CSS 3D Captioned Domino Image](https://codepen.io/dudleystorey/pen/KFLJp)
-* [MSlider 3D](https://codepen.io/daniesy/pen/lvuoG)
+* [IS Slider 3D](https://codepen.io/detain/pen/vYBQdaO)
 * [Pure CSS Gallery](https://codepen.io/miroot/pen/LEZvgV)
 * [3D Carousel Using TweenMax.js & jQuery](https://codepen.io/johnblazek/pen/nceyw)
 * [CSS3 3D Transform Experiment](https://codepen.io/DaveOdden/pen/BDzHw)
@@ -24,7 +24,7 @@
 * [Direction aware image gallery effect](https://codepen.io/8bitcode/pen/vtxeb)
 * [FIFA World Cup 2014 Brazil Simple Gallery](https://codepen.io/unmeshpro/pen/Coeyd)
 * [Parallax Image Scrolling Animation with CSS 3D (Prototype)](https://codepen.io/dudleystorey/pen/YWgAEP)
-* [3D images gallery](https://codepen.io/ImBobby/pen/uKbnl)
+* [3D images gallery](https://codepen.io/detain/pen/LYPXdRp)
 
 ![3D Carousel Gallery](https://github.com/detain/neverending-eye-candy-gallery/wiki/shots/dudleystorey_kiajB.png)
 ![CSS 3D Image Flip Gallery With Dynamic Shadows](https://github.com/detain/neverending-eye-candy-gallery/wiki/shots/dudleystorey_KdAev.png)
