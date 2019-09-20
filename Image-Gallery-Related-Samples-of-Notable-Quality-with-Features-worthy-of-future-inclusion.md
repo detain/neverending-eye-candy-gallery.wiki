@@ -2,10 +2,7 @@
 
 ## Image 3D Galleries
 
-![3D Carousel Gallery](https://codepen.io/dudleystorey/pen/kiajB/images/small.png)
-
 * [3D Carousel Gallery](https://codepen.io/dudleystorey/pen/kiajB)
-
 * [CSS 3D Image Flip Gallery With Dynamic Shadows](https://codepen.io/dudleystorey/pen/KdAev)
 * [CSS 3D Bending Effect - Page Flip](https://codepen.io/_fbrz/pen/whxbF)
 * [3D Photograph](https://codepen.io/nickpettit/pen/gKqFh)
