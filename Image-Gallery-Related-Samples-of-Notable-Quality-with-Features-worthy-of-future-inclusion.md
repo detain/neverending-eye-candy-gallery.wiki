@@ -1,7 +1,17 @@
 # Code Samples and Links
 
+## Video.JS Samples
+
+* [Video.js Documentation](https://docs.videojs.com/)
+* [Responsive Video.js Example (v4.3)](https://codepen.io/detain/pen/pozQxZp)
+* [Multiple responsive Video.js players](https://codepen.io/detain/pen/ExYOdRO)
+* [VideoJS YouTube + MP4 Players](https://codepen.io/detain/pen/MWgzPQQ)
+* [Video.js Default Skin](https://codepen.io/detain/pen/wvwQYva)
+
+
 ## Image 3D Galleries
 
+* [3D Image Spinner with BGM](https://codepen.io/detain/pen/qBWQJMG)
 * [Parallax Image Scrolling Animation with CSS 3D (Prototype)](https://codepen.io/detain/pen/gOYQzzE)
 * [3D Gallery](https://codepen.io/detain/pen/QWLJrrb)
 * [3D images gallery](https://codepen.io/detain/pen/LYPXdRp)
