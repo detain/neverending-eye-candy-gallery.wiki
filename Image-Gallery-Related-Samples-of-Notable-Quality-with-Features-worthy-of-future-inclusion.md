@@ -1,5 +1,10 @@
 # Code Samples and Links
 
+## Page Links
+
+* [Checkbox Trickery: Simple Toggle](https://codepen.io/detain/pen/wvwQYZe)
+
+
 ## Video.JS Samples
 
 * [Video.js Documentation](https://docs.videojs.com/)
