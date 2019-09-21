@@ -1,18 +1,6 @@
 # Code Samples and Links
 
-## Page Links
-
-* [Checkbox Trickery: Simple Toggle](https://codepen.io/detain/pen/wvwQYZe)
-
-
-## Video.JS Samples
-
-* [Video.js Documentation](https://docs.videojs.com/)
-* [Responsive Video.js Example (v4.3)](https://codepen.io/detain/pen/pozQxZp)
-* [Multiple responsive Video.js players](https://codepen.io/detain/pen/ExYOdRO)
-* [VideoJS YouTube + MP4 Players](https://codepen.io/detain/pen/MWgzPQQ)
-* [Video.js Default Skin](https://codepen.io/detain/pen/wvwQYva)
-
+* [Lazy loading... pausing and resuming HTML5 videos - with IntersectionObserver](https://codepen.io/palamida/pen/BaBqgKY)
 
 ## Image 3D Galleries
 
