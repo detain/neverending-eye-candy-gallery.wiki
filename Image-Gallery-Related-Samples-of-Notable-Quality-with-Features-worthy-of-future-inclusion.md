@@ -1,6 +1,10 @@
 # Code Samples and Links
 
-* [Lazy loading... pausing and resuming HTML5 videos - with IntersectionObserver](https://codepen.io/palamida/pen/BaBqgKY)
+* [Lazy loading... pausing and resuming HTML5 videos - with IntersectionObserver](https://codepen.io/detain/pen/yLBwXRj)
+* [Grid Fade and Intersection Observer Lazyload](https://codepen.io/detain/pen/pozYwPW)
+* [Guided](https://codepen.io/ycw/pen/LgJEor)
+* [Intersection Observer (used for autoplay video when scrolling to view, etc.)](https://codepen.io/hectorguo/pen/ybOKEJ)
+
 
 ## Image 3D Galleries
 
