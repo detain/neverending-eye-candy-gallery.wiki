@@ -1,5 +1,11 @@
 # Code Samples and Links
 
+## using browser storage for settings
+
+* [localStorage Test](https://codepen.io/gab/pen/AxFoB)
+
+## Start/Stopping videos when they arent on screen
+
 * [Lazy loading... pausing and resuming HTML5 videos - with IntersectionObserver](https://codepen.io/detain/pen/yLBwXRj)
 * [Grid Fade and Intersection Observer Lazyload](https://codepen.io/detain/pen/pozYwPW)
 * [Guided](https://codepen.io/ycw/pen/LgJEor)
